@@ -1,0 +1,32 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="Eslint" enabled="true" level="WARNING" enabled_by_default="true" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <value>
+          <list size="11">
+            <item index="0" class="java.lang.String" itemvalue="Bottleneck" />
+            <item index="1" class="java.lang.String" itemvalue="numba" />
+            <item index="2" class="java.lang.String" itemvalue="jupyter-core" />
+            <item index="3" class="java.lang.String" itemvalue="fastcache" />
+            <item index="4" class="java.lang.String" itemvalue="pycurl" />
+            <item index="5" class="java.lang.String" itemvalue="cytoolz" />
+            <item index="6" class="java.lang.String" itemvalue="jupyterlab-server" />
+            <item index="7" class="java.lang.String" itemvalue="ruamel-yaml" />
+            <item index="8" class="java.lang.String" itemvalue="pycosat" />
+            <item index="9" class="java.lang.String" itemvalue="jupyter-client" />
+            <item index="10" class="java.lang.String" itemvalue="llvmlite" />
+          </list>
+        </value>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyUnresolvedReferencesInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredIdentifiers">
+        <list>
+          <option value="App.create_app" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
