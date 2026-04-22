@@ -1,6 +1,6 @@
 # 🧬 GlycoScan
 
-**glycoRNA_annotation** is a lightweight command-line tool for annotating genomic BED regions against a glycoRNA reference database and a general RNA annotation database.
+**GlycoScan** is a lightweight command-line tool for annotating genomic BED regions against a glycoRNA reference database and a general RNA annotation database.
 
 It is designed for:
 
